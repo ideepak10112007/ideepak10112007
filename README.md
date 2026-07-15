@@ -11,7 +11,7 @@ I am a Computer Science Engineering undergraduate at the Chennai Institute of Te
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | C, C++, Python, SQL (MySQL), HTML5, CSS3, JavaScript, HDL, LaTeX |
+| **Languages** | C, C++, Java, Python, SQL (MySQL), HTML5, CSS3, JavaScript, HDL, LaTeX |
 | **Frameworks & UI** | Streamlit, Vanilla JS, XAMPP |
 | **AI & Models** | LLaMA 3.2, Ollama, NLP Intent Classification, Generative AI |
 | **Tools & Platforms** | Git, GitHub, GitHub Copilot, Linux environments, Blender, Canva |
